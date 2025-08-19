@@ -1,0 +1,18 @@
+{
+    "title": "Data Scientist - Set 8",
+    "prompt": "Generat interview questions  Data Scientist. Each set should be unique but similar in theme. No of question should not exceed 10 not less than 10",
+    "questions": [
+        "Can you walk me through your process for identifying and collecting relevant data for a complex problem?",
+        "How do you stay current with new tools and methodologies in the field, and can you give me an example of a new skill you've learned recently?",
+        "What is your approach to data preprocessing, and how do you handle missing or noisy data?",
+        "Can you describe a particularly challenging data analysis problem you've faced, and how you overcame it?",
+        "How do you balance the need for data-driven insights with the constraints of limited data or resources?",
+        "What role do you believe a data scientist should play in influencing business decisions, and can you give an example from your experience?",
+        "Can you explain the concept of bias in machine learning, and how do you mitigate it in your models?",
+        "How do you ensure the reproducibility and interpretability of your results?",
+        "Can you walk me through your process for communicating complex technical results to non-technical stakeholders, such as product managers or executives?",
+        "How do you evaluate the success of a data science project, and what metrics do you use to measure its impact?",
+        "Can you describe a situation where you had to work with a cross-functional team, and how you contributed to its success?"
+    ],
+    "created_at": "2025-05-20T06:49:54.750528+00:00"
+}

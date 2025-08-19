@@ -1,0 +1,17 @@
+{
+    "title": "Data Scientist - Set 10",
+    "prompt": "Generat interview questions  Data Scientist. Each set should be unique but similar in theme. No of question should not exceed 10 not less than 10",
+    "questions": [
+        "Can you explain the concept of overfitting in machine learning and how you would prevent it in a real-world scenario?",
+        "How do you handle missing or noisy data in a dataset, and what strategies would you use to impute or remove it?",
+        "What is your experience with Bayesian and frequentist approaches to statistical modeling, and when would you choose one over the other?",
+        "How do you ensure that your machine learning models are fair and unbiased, and what metrics would you use to measure this?",
+        "What is your process for feature engineering and selection, and how do you determine which features are most important for a given problem?",
+        "Can you walk me through your process for debugging a machine learning model that is not performing as expected?",
+        "How do you evaluate the performance of a machine learning model, and what metrics would you use to compare the performance of different models?",
+        "Can you describe a project you worked on where you had to communicate complex technical results to a non-technical audience, and how you handled stakeholder expectations?",
+        "What is your approach to model interpretability, and how do you ensure that your models are transparent and explainable?",
+        "How do you stay current with new developments and advancements in the field of machine learning and data science, and can you give me an example of a recent advancement that interests you?"
+    ],
+    "created_at": "2025-05-20T06:49:54.990018+00:00"
+}

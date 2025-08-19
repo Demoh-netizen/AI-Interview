@@ -1,0 +1,53 @@
+.conversation-display {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  width: 100%;
+}
+
+.transcript-area {
+  flex: 1;
+  overflow-y: auto;
+  box-shadow: none;
+  max-height: 500px;
+  // padding: 10px;
+  // border: 1px solid #ccc;
+  border-radius: 8px;
+  background-color: #f9f9f9;
+}
+
+.transcript-entry {
+  margin-bottom: 10px;
+  padding: 10px 15px;
+  border-radius: 20px;
+  max-width: 80%;
+  background-color: #e0e0e0;
+  position: relative;
+  clear: both;
+}
+
+.speaker-label {
+  font-weight: bold;
+  margin-right: 5px;
+  display: none;
+}
+
+.speaker-text {
+  display: block;
+  white-space: pre-wrap;
+  word-wrap: break-word;
+}
+
+.speaker-ai {
+  color: #333;
+  background-color: white;
+  float: left;
+  border-bottom-left-radius: 0;
+}
+
+.speaker-candidate {
+  color: black;
+  background-color: #EEECF7;
+  float: right;
+  border-bottom-right-radius: 0;
+}

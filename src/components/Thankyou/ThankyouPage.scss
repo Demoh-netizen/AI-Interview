@@ -1,0 +1,103 @@
+.thank-you-page {
+  width: 100%;
+  min-height: 100vh;
+  background: #FFFFFF;
+  font-family: 'Montserrat', sans-serif;
+}
+
+.page-header {
+  width: 1200px;
+  height: 72px;
+  background: #FFFFFF;
+  border-bottom: 1px solid #E6E8EC;
+  display: flex;
+  align-items: center;
+  padding-left: 48px;
+  
+  .happier-logo {
+    width: 141.5px;
+    height: 24px;
+  }
+}
+
+.main-frame {
+  width: 1200px;
+  height: 420px;
+  padding: 24px 48px;
+  gap: 8px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.content-frame {
+  width: 1344px;
+  height: 687px;
+  padding: 32px 48px;
+  gap: 8px;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.icon-frame {
+  width: 480px;
+  height: 218px;
+  max-width: 480px;
+  gap: 24px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 24px;
+  
+  .happier-icon {
+    width: 120px;
+    height: 120px;
+  }
+}
+
+.text-content-frame {
+  width: 480px;
+  height: 74px;
+  gap: 16px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.text-wrapper {
+  width: 480px;
+  height: 74px;
+  gap: 8px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.thank-you-title {
+  width: 255px;
+  height: 30px;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 30px;
+  letter-spacing: 0.15px;
+  color: #091E42;
+  text-align: center;
+  margin: 0;
+}
+
+.thank-you-description {
+  width: 480px;
+  height: 36px;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 18px;
+  letter-spacing: 0.4px;
+  text-align: center;
+  color: #848EA0;
+  margin: 0;
+}

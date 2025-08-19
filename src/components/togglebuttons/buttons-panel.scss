@@ -1,0 +1,51 @@
+.buttons-panel {
+  display: flex;
+  justify-content: end;
+  // gap: 1rem;
+  margin-top: -3rem;
+  position: relative;
+  bottom: -36px;
+  margin-right: 80px;
+}
+
+.buttons-panel .btn {
+  border-radius: 25px ;
+  padding: 0.5rem 1rem;
+  min-width: 140px;   
+  font-weight: 600;
+  cursor: pointer;
+  // border-radius: 4px;
+  transition: background-color 0.3s ease;
+  color: #333;
+  border: none;
+}
+
+.btn-icon {
+  width: 20px;
+  height: 20px;
+  margin-right: 0.6rem;       // ✅ More spacing between icon and text
+  object-fit: contain;
+}
+.buttons-panel .btn.video {
+  background: white; // Light blue
+  margin-right: -22px;
+  z-index: 2;
+}
+
+// 🎯 Style for Notepad button
+.buttons-panel .btn.notepad {
+  background: #E6E8EC; // Light orange
+}
+
+.buttons-panel .btn.active,
+.buttons-panel .btn:hover {
+  background: white;
+  // border-color: #f5a623;
+  color: black;
+  // border-radius: 25px;
+}
+
+.buttons-panel .btn:disabled {
+  cursor: default;
+  opacity: 1.5;
+}

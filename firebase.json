@@ -1,0 +1,30 @@
+{
+  "functions": {
+    "source": "functions"
+  },
+  "hosting": {
+    "public": "build",
+    "rewrites": [
+      {
+    "source": "/start-interview/**",
+    "function": "apiProxy"
+  },
+   {
+    "source": "/complete-interview/**",
+    "function": "apiProxy"
+  },
+  {
+    "source": "/transcribe/audio**",
+    "function": "apiProxy"
+  },
+  {
+        "source": "/question_set_files/**",
+        "function": "apiProxy"
+      },
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  }
+}

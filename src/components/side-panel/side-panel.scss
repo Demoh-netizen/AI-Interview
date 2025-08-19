@@ -1,0 +1,43 @@
+.side-panel {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background-color: #fff;
+  // border-left: 1px solid #ddd;
+  // padding: 10px;
+  // width: 350px;
+  transition: width 0.3s ease;
+}
+
+.side-panel:not(.open) {
+  width: 50px;
+  transition: width 0.3s ease;
+}
+
+.side-panel .top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #ddd;
+}
+
+.side-panel .top h2 {
+  margin: 0;
+  font-size: 1.2em;
+  color: #333;
+}
+
+.side-panel .opener {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #666;
+  font-size: 1.5em;
+}
+
+.side-panel-main-content {
+  flex: 1;
+  overflow-y: auto;
+  padding-top: 10px;
+}
